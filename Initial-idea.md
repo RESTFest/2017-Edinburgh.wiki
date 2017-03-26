@@ -1,4 +1,4 @@
-Welcome to the 2016-Edinburgh wiki!
+Welcome to the 2017-Edinburgh wiki!
 
 The first RESTFest to be conceived outside of it's home in Greenville, SC. We're going to follow the same format for RESTFest, but do it on a different continent. We've picked Edinburgh as a host city due to having a nearby international airport and simply, because it's Edinburgh (and who doesn't love Edinburgh?).
 

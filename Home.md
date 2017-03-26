@@ -1,6 +1,6 @@
-## Welcome to RESTFest UK (July 14-16, 2016)
+## Welcome to RESTFest UK (May 18-10, 2017)
 
-[![Gitter](https://badges.gitter.im/RESTFest/2016-Edinburgh.svg)](https://gitter.im/RESTFest/2016-Edinburgh?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Gitter](https://badges.gitter.im/RESTFest/2017-Edinburgh.svg)](https://gitter.im/RESTFest/2017-Edinburgh?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ###[[RESTFest UK Photos!|http://g.mamund.com/restfest-edinburgh-photos]]
 
@@ -16,12 +16,12 @@
  * [Panel Discussions](Panels)
  * [Code of Conduct](Code-of-Conduct)
  * [About Open Conferences](About)
- * [Gitter](https://gitter.im/RESTFest/2016-Edinburgh)
+ * [Gitter](https://gitter.im/RESTFest/2017-Edinburgh)
 
 ### Join Us!
 Once you have a ticket, add a page [[here|speakers]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
 
-Check out our website <http://2016.uk.restfest.org/>
+Check out our website <http://2017.uk.restfest.org/>
 
 Join the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest)
 

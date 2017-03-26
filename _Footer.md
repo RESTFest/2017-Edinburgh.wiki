@@ -1,1 +1,1 @@
-[**Home**](https://github.com/RESTFest/2016-Edinburgh/wiki/) :: [**Agenda**](agenda) :: [**Speakers**](speakers) :: [**Code of Conduct**](Code-of-Conduct) :: [**About**](about)
+[**Home**](https://github.com/RESTFest/2017-Edinburgh/wiki/) :: [**Agenda**](agenda) :: [**Speakers**](speakers) :: [**Code of Conduct**](Code-of-Conduct) :: [**About**](about)
