@@ -6,7 +6,6 @@
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
 		<h3 class="ddheader"><a href="https://github.com/RESTFest/2017-Edinburgh/wiki/HackDay">Thursday - Hack Day</a></h3>
-
 <table style="width: 95%;" border="0">
 <tbody>
 <tr>
@@ -48,7 +47,7 @@
 </tr>
 </tbody>
 </table>
-			</div></div>
+			</div>
 
 	<div id="dditem_127" class="item html 26">
 		<a id="ddlink_127"></a>
@@ -61,12 +60,45 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" width="300">Check-in, Coffee &amp; [[breakfast]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; width: 200px; text-align: center;">&#160;<br /></td>
 </tr>
-
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
+</tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:30-1:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">[[Lunch]]<strong>&#160;</strong><strong><br /></strong></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-2:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">2:30-3:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">BREAK</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers><br /></td>
 </tr>
 
 <tr>
@@ -78,7 +110,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:00-8:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
- <b>KEYNOTE</b><br />
+ <b>KEYNOTE</b>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">TBD</td>
 </tr>
@@ -112,11 +144,22 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:30-13:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-12:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Talks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Various speakers</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-13:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lunch]]<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:00-15:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Talks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Various speakers</td>
+</tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">15:30-16:00</td>
