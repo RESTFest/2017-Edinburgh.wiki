@@ -49,10 +49,12 @@
 </table>
 			</div>
 
-	<div id="dditem_127" class="item html 26">
-		<a id="ddlink_127"></a>
-		<h3 class="ddheader"><a href="https://github.com/RESTFest/2017-Edinburgh/wiki/StackDay">Friday - Stack Demo Day & Keynote</a> </h3>
+<div id="dditem_127" class="item html 26">
+<a id="ddlink_127"></a>
+<h3 class="ddheader"><a href="https://github.com/RESTFest/2017-Edinburgh/wiki/StackDay">Friday - Stack Demo Day & Keynote</a> </h3>
+
 <p>REST and Hypermedia APIs are made up of many moving parts, and often those get overlooked or undervalued. We wanted to give developers and API designers the chance to pitch and explain their approaches.</p>
+
 <table style="width: 95%;" border="0">
 <tbody>
 <tr>
@@ -72,19 +74,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-2:00PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">Talks<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">2:30-3:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-3:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Talks</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various speakers<br /></td>
 </tr>
