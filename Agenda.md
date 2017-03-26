@@ -6,6 +6,7 @@
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
 		<h3 class="ddheader"><a href="https://github.com/RESTFest/2017-Edinburgh/wiki/HackDay">Thursday - Hack Day</a></h3>
+
 <table style="width: 95%;" border="0">
 <tbody>
 <tr>
@@ -47,7 +48,7 @@
 </tr>
 </tbody>
 </table>
-			</div>
+			</div></div>
 
 	<div id="dditem_127" class="item html 26">
 		<a id="ddlink_127"></a>
