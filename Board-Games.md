@@ -7,6 +7,6 @@ If you'll be bringing a game, list it hear to help others plan/prepare
  * Cosmic Encounter ([[Ben Longden|ben-longden]])
  * Exploding Kittens ([[Ben Longden|ben-longden]])
  * Set, the card game
- * Dixit 1 and 2 ([[Tomasz Pluskiewicz|tpluscode]])
+ * [Dixit with one expansion](https://en.wikipedia.org/wiki/Dixit_(card_game)) ([[Tomasz Pluskiewicz|tpluscode]])
  * [add your game here]
 
