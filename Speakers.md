@@ -13,5 +13,6 @@ We look forward to hearing from you!
 
 ### Speakers
 * [[MikeAmundsen]]
-* ...your name here...
 * [[Martin Danielsson]]
+* [[Shelby Switzer]]
+* ...your name here...
