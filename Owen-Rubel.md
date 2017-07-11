@@ -13,11 +13,9 @@ Owen Rubel is an original team member of Amazon(95-98) and the creator of API Ch
  * **Background** : _NA_
  * **Slides** : [[Here|https://www.slideshare.net/bobdobbes/university-of-washington-the-new-api-pattern]]
 
-#### ACTUAL API Chaining (TM)
+#### REAL API Chaining (TM)
  * **Level** : Intermediate
  * **Description** : API Chaining(TM) is an open source process that involves abstraction of communication layer from business logic on the backend so you can share you I/O state. By Doing this, you can **DYNAMICALLY** chain/batch API's using **ONE request/response**. This differs from others who have illegally used the term 'API Chaining' in that:
 * their is no hardcoding of the relationships between the chains
 * it is not based on Rest URIs/Eager fetching (hence it is relational; not heirarchical)
 * it uses one request/response. Not one per API call!
- * **Background** : _NA_
- * **Slides** : [[Here|https://www.slideshare.net/bobdobbes/university-of-washington-the-new-api-pattern]]
